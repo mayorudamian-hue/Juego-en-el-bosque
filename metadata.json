@@ -1,0 +1,6 @@
+{
+  "name": "Autumn Forest 3D Simulator",
+  "description": "An interactive, optimized 3D environment representing a rustic house in an autumn forest at sunset, featuring realistic physics, dynamic lighting, instanced rendering, and LOD controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
